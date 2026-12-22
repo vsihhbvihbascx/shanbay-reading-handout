@@ -1,0 +1,21 @@
+{
+  "slug": "Demo-Handout-A4",
+  "source": "DEMO TEXT · SELF-WRITTEN SAMPLE · 演示用自写短文，非任何出版物原文",
+  "title_en": "Why Your Reading Notes Never Get Read Again\n(and How a Handout Fixes It)",
+  "title_cn": "为什么你做的阅读笔记再也没被翻开过（以及一张讲义怎么解决它）",
+  "footer": "Reading Notes Demo · 精简打印版 · A4",
+  "notes_label": "笔记",
+  "paragraphs": [
+    "Most people read a great deal and remember almost nothing. **Peek** into any notebook and you will find lines copied word for word, page after page, with no sign that a single sentence was ever **digested**. The notes look like work, and that is exactly the problem: they were produced by the hand, not by the mind.",
+    "A **handout** is different. It is a single sheet you can hold, fold and mark. Because it is short, everything on it must earn its place: a title that states the question, a body of text with the few decisive words already **highlighted**, and a narrow margin left empty for your own questions. Nothing else survives.",
+    "The margin matters more than the text. When you copy a sentence you are **reducing** it; when you write a question in the margin you are arguing with it. That small act of resistance is what makes a passage stay. Readers who never argue forget; readers who argue keep an opinion, and the opinion is what drags the details back with it.",
+    "Some readers worry that printing a page is a waste. In practice the opposite happens: paper is **scarce**, so you choose what to print carefully, and once a page is in your bag you read it far more often than a document buried in a folder of screenshots. **Attention** follows friction, and a sheet of paper has very little of it.",
+    "Two or three **stubborn** sentences are usually enough to hold an entire article together. Pick the ones that carry the argument: the definition, the contrast, the conclusion. Copy them under a separate heading, study how the clauses are built, and you will find that the rest of the text becomes easy to reconstruct from them.",
+    "None of this requires an app, a subscription or a connection. It requires that the text be laid out so that reading, marking and reviewing happen on the same surface. Print one page, read it twice, and write in the margin. The notes you never re-read are the notes you never made on paper."
+  ],
+  "sentences": [
+    { "text": "Because it is short, everything on it must earn its place: a title that states the question, a body of text with the few decisive words already highlighted, and a narrow margin left empty for your own questions.", "ref": "¶2" },
+    { "text": "Readers who never argue forget; readers who argue keep an opinion, and the opinion is what drags the details back with it.", "ref": "¶3" },
+    { "text": "Two or three stubborn sentences are usually enough to hold an entire article together.", "ref": "¶5" }
+  ]
+}

@@ -1,0 +1,16 @@
+# 运行产物
+_work/
+*.pdf
+*-p[0-9].png
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# 本机 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
